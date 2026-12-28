@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './LoginPage.css';
+import logo from './assets/logo.png';
 
 const API_BASE = '/api';
 
@@ -52,7 +53,7 @@ export default function LoginPage({ onAuthenticated, onBackHome }) {
 
         <p className="threads-context">
           {mode === 'login'
-            ? "Log in to confirm it's really you, then tell us about your event."
+            ? "Log in with threads account  to confirm it's really you, then tell us about your event."
             : 'Create an account to request a sponsored ticket.'}
         </p>
 
@@ -127,17 +128,6 @@ export default function LoginPage({ onAuthenticated, onBackHome }) {
   );
 }
 
-// Original stand-in glyph — not a reproduction of Meta's Threads logo artwork.
-// Swap in your own asset here if you want the real mark for a private/local project.
 function ThreadsMark() {
-  return (
-    <svg className="threads-logo" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path
-        d="M24 4C13 4 6 12 6 24s7 20 18 20c9 0 15-5 15-12 0-5.5-3.5-9-9-9-3.5 0-6 1.7-6 4.3 0 1.8 1.2 3 3 3 1 0 1.7-.5 1.7-1.3 0-.5-.3-.8-.3-1.2 0-.5.4-.8 1-.8 1.6 0 2.6 1.6 2.6 3.7 0 3.3-2.8 5.6-7.2 5.6-5.8 0-9.8-4.3-9.8-11.3 0-8 4.6-13.2 11.5-13.2 6 0 10.3 3.6 11.3 9.3"
-        stroke="currentColor"
-        strokeWidth="3.2"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
+  return <img className="threads-logo" src={logo} alt="Logo" />;
 }
