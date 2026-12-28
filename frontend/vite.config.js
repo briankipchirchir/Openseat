@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://openseat-4oh0.onrender.com/',
+        target: 'https://openseat-4oh0.onrender.com',
         changeOrigin: true
       }
     }
