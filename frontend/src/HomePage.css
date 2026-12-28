@@ -1,0 +1,474 @@
+:root {
+  --os-bg: #15122a;
+  --os-bg-elevated: #1e1a38;
+  --os-gold: #f4b942;
+  --os-rose: #e3516b;
+  --os-text: #f7f3ea;
+  --os-muted: #9a93b8;
+  --os-line: rgba(247, 243, 234, 0.14);
+}
+
+.home {
+  background: var(--os-bg);
+  color: var(--os-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+}
+
+.home h1,
+.home h2,
+.home h3,
+.home-logo {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Nav */
+.home-nav {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 28px 24px 0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.home-logo {
+  font-size: 22px;
+  letter-spacing: 0.3px;
+}
+
+.home-nav-links {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+}
+
+.home-nav-links a {
+  color: var(--os-muted);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.home-nav-links a:hover {
+  color: var(--os-text);
+}
+
+.home-nav-cta {
+  background: transparent;
+  border: 1px solid var(--os-line);
+  color: var(--os-text);
+  padding: 9px 18px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.home-nav-cta:hover {
+  border-color: var(--os-gold);
+  color: var(--os-gold);
+}
+
+/* Mobile hamburger toggle (hidden on desktop, shown under the 640px breakpoint below) */
+.home-menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.home-menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--os-text);
+  border-radius: 2px;
+}
+
+.home-mobile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 4px 24px 16px;
+}
+
+.home-mobile-menu a {
+  color: var(--os-text);
+  text-decoration: none;
+  font-size: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--os-line);
+}
+
+/* Focus states for keyboard users — only shows on keyboard focus, not mouse clicks */
+.home *:focus-visible {
+  outline: 2px solid var(--os-gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Hero */
+.home-hero {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 96px 24px 64px;
+  text-align: left;
+}
+
+.home-hero h1 {
+  font-size: 52px;
+  line-height: 1.08;
+  letter-spacing: -0.5px;
+}
+
+.home-hero-sub {
+  color: var(--os-muted);
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 54ch;
+  margin: 24px 0 0;
+}
+
+.home-hero-caveat {
+  color: var(--os-muted);
+  font-size: 13px;
+  opacity: 0.8;
+  margin: 12px 0 0;
+}
+
+.home-hero-actions {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.home-cta-primary {
+  background: var(--os-gold);
+  color: #1a1407;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.home-cta-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.home-cta-secondary {
+  color: var(--os-text);
+  font-size: 14px;
+  text-decoration: underline;
+  text-decoration-color: var(--os-line);
+  text-underline-offset: 4px;
+}
+
+.home-cta-secondary:hover {
+  text-decoration-color: var(--os-gold);
+}
+
+/* Hero chips */
+.home-chip-row {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 32px 0 0;
+  padding: 0;
+}
+
+.home-chip-row li {
+  border: 1px solid var(--os-line);
+  color: var(--os-muted);
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 100px;
+}
+
+/* Example ticket stubs */
+.home-examples {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.home-examples h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.home-examples-sub {
+  color: var(--os-muted);
+  font-size: 14px;
+  margin: 0 0 32px;
+}
+
+.home-stub-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.home-stub {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+  background: var(--os-bg-elevated);
+  border-radius: 14px;
+  padding: 22px 20px;
+  border-left: 2px dashed var(--os-line);
+}
+
+.home-stub-kind {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  color: var(--os-gold);
+  border: 1px solid rgba(244, 185, 66, 0.35);
+  border-radius: 100px;
+  padding: 3px 10px;
+  margin-bottom: 14px;
+}
+
+.home-stub h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.home-stub p {
+  color: var(--os-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Personal note */
+.home-note {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.home-note p {
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-size: 21px;
+  line-height: 1.5;
+  color: var(--os-text);
+  margin: 0 0 16px;
+}
+
+.home-note span {
+  color: var(--os-muted);
+  font-size: 14px;
+}
+
+/* FAQ */
+.home-faq {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.home-faq h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.home-faq details {
+  border-top: 1px solid var(--os-line);
+  padding: 16px 0;
+}
+
+.home-faq details:last-of-type {
+  border-bottom: 1px solid var(--os-line);
+}
+
+.home-faq summary {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  list-style: none;
+}
+
+.home-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-faq summary::before {
+  content: '+';
+  color: var(--os-gold);
+  margin-right: 10px;
+  font-family: 'Fraunces', serif;
+}
+
+.home-faq details[open] summary::before {
+  content: '−';
+}
+
+.home-faq details p {
+  color: var(--os-muted);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 12px 0 0 20px;
+  max-width: 54ch;
+}
+
+/* Ticket perforation divider */
+.perforation {
+  max-width: 1040px;
+  margin: 0 auto;
+  height: 2px;
+  background-image: radial-gradient(circle, var(--os-line) 1.5px, transparent 1.6px);
+  background-size: 16px 2px;
+  background-repeat: repeat-x;
+}
+
+/* Shared section rhythm */
+.home-mission,
+.home-steps,
+.home-disclaimer,
+.home-final-cta {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.home-mission h2,
+.home-steps h2,
+.home-disclaimer h2,
+.home-final-cta h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.home-mission p {
+  color: var(--os-muted);
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 58ch;
+}
+
+/* Steps */
+.home-steps-list {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.home-steps-list li {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.home-step-index {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--os-line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Fraunces', serif;
+  font-size: 15px;
+  color: var(--os-gold);
+}
+
+.home-steps-list h3 {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.home-steps-list p {
+  color: var(--os-muted);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 48ch;
+}
+
+.home-steps-caveat {
+  color: var(--os-muted);
+  font-size: 13px;
+  opacity: 0.8;
+  margin: 24px 0 0;
+}
+
+/* Disclaimer */
+.home-disclaimer {
+  background: var(--os-bg-elevated);
+  border-radius: 20px;
+  max-width: 632px;
+}
+
+.home-disclaimer h2 {
+  font-size: 22px;
+  color: var(--os-text);
+}
+
+.home-disclaimer p {
+  color: var(--os-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 54ch;
+}
+
+.home-disclaimer-privacy {
+  margin-top: 16px !important;
+  font-size: 13px !important;
+  opacity: 0.85;
+}
+
+/* Final CTA */
+.home-final-cta {
+  text-align: center;
+  padding-bottom: 96px;
+}
+
+.home-final-cta h2 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.home-footer {
+  text-align: center;
+  color: var(--os-muted);
+  font-size: 13px;
+  padding: 28px 24px 40px;
+  border-top: 1px solid var(--os-line);
+}
+
+@media (max-width: 640px) {
+  .home-hero h1 {
+    font-size: 38px;
+  }
+  .home-nav-links {
+    display: none;
+  }
+  .home-menu-toggle {
+    display: flex;
+  }
+}

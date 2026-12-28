@@ -1,0 +1,150 @@
+.request-page {
+  min-height: 100vh;
+  background: #15122a;
+  color: #f7f3ea;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.request-card {
+  width: 100%;
+  max-width: 460px;
+  background: #1e1a38;
+  border-radius: 20px;
+  padding: 40px 36px;
+}
+
+.request-card h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.request-sub {
+  color: #9a93b8;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 28px;
+}
+
+.request-sub strong {
+  color: #f7f3ea;
+}
+
+.request-field {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.request-field span {
+  display: block;
+  font-size: 13px;
+  color: #9a93b8;
+  margin-bottom: 6px;
+}
+
+.request-field input,
+.request-field textarea {
+  width: 100%;
+  background: #15122a;
+  border: 1px solid rgba(247, 243, 234, 0.14);
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #f7f3ea;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+}
+
+.request-field input:focus,
+.request-field textarea:focus {
+  border-color: #f4b942;
+}
+
+.request-field input::placeholder,
+.request-field textarea::placeholder {
+  color: #665f85;
+}
+
+.request-row {
+  display: flex;
+  gap: 12px;
+}
+
+.request-row .request-field {
+  flex: 1;
+}
+
+.request-error {
+  color: #e3516b;
+  font-size: 13px;
+  margin: -4px 0 16px;
+}
+
+.request-submit {
+  width: 100%;
+  background: #f4b942;
+  color: #1a1407;
+  border: none;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.request-submit:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.request-back {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: none;
+  border: none;
+  color: #9a93b8;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  margin-top: 20px;
+  padding: 0;
+}
+
+.request-back:hover {
+  color: #f7f3ea;
+}
+
+.request-back--text {
+  margin-top: 28px;
+}
+
+.request-page *:focus-visible {
+  outline: 2px solid #f4b942;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (max-width: 480px) {
+  .request-card {
+    padding: 32px 22px;
+    border-radius: 16px;
+  }
+
+  .request-card h1 {
+    font-size: 24px;
+  }
+
+  .request-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
