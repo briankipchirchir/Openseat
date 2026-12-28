@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, useNavigate } from 'react-route
 import HomePage from './HomePage.jsx';
 import LoginPage from './LoginPage.jsx';
 import RequestForm from './RequestForm.jsx';
+import AdminPage from './AdminPage.jsx';
 import ScrollToTop from './ScrollToTop.jsx';
 
 function AppRoutes({ username, setUsername }) {
@@ -36,6 +37,8 @@ function AppRoutes({ username, setUsername }) {
           )
         }
       />
+
+      <Route path="/admin" element={<AdminPage />} />
 
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
