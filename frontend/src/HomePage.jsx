@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import './HomePage.css';
 
 export default function HomePage({ onStartRequest }) {
@@ -221,7 +222,11 @@ export default function HomePage({ onStartRequest }) {
         </section>
       </main>
 
-      <footer className="home-footer">OpenSeat — funded by one person, for anyone.</footer>
+      <footer className="home-footer">
+        <Link to="/admin" className="home-footer-link">
+          OpenSeat — funded by one person, for anyone.
+        </Link>
+      </footer>
     </div>
   );
 }

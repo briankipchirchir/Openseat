@@ -455,10 +455,18 @@
 
 .home-footer {
   text-align: center;
-  color: var(--os-muted);
   font-size: 13px;
   padding: 28px 24px 40px;
   border-top: 1px solid var(--os-line);
+}
+
+.home-footer-link {
+  color: var(--os-muted);
+  text-decoration: none;
+}
+
+.home-footer-link:hover {
+  color: var(--os-text);
 }
 
 @media (max-width: 640px) {
